@@ -1,0 +1,17 @@
+.greeting{
+  color: rgb(45, 177, 118);
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  text-align: center;
+}
+
+.premium {
+  color: rgb(45, 126, 118);
+  font-family: cursive;
+  text-align: center;
+}
+
+.tasks {
+  color:  rgb(45, 190, 118);
+  font-family: cursive;
+  text-align: left;
+}
